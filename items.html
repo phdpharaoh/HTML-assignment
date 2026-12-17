@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Items - Divine Glory Mothercare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- top menu -->
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Divine Glory Mothercare</a>
+      <button type="button" id="menuBtn" aria-expanded="false">☰ Menu</button>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="items.html">Our Items</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><button type="button" id="themeBtn">Dark mode</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Our Items</h1>
+    <p>Click a button to see only what you want. Ask us for the price.</p>
+
+    <div class="filters">
+      <button type="button" class="filter active" data-type="all">All</button>
+      <button type="button" class="filter" data-type="baby">For baby</button>
+      <button type="button" class="filter" data-type="mum">For mum</button>
+    </div>
+
+    <section class="boxes">
+      <article class="item" data-type="baby">
+        <img src="images/clothes.svg" alt="Baby clothes">
+        <h2>Baby clothes</h2>
+        <p>Dresses, shirts, socks and caps.</p>
+      </article>
+      <article class="item" data-type="baby">
+        <img src="images/feeding.svg" alt="Baby feeding bottle">
+        <h2>Feeding items</h2>
+        <p>Bottles, cups, bowls and spoons.</p>
+      </article>
+      <article class="item" data-type="baby">
+        <img src="images/diapers.svg" alt="Baby diapers">
+        <h2>Diapers and wipes</h2>
+        <p>Different sizes for your baby.</p>
+      </article>
+      <article class="item" data-type="baby">
+        <img src="images/bath.svg" alt="Baby bath tub">
+        <h2>Bath items</h2>
+        <p>Bathtubs, towels, soap and pomade.</p>
+      </article>
+      <article class="item" data-type="mum">
+        <img src="images/mum.svg" alt="Mother holding her baby">
+        <h2>Mother care</h2>
+        <p>Maternity pads, nursing bras and breast pumps.</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Divine Glory Mothercare, Kejetia Dubua Market, Kumasi</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* my colours */
+:root { --main: #b0305f; --bg: #fff6f9; --box: #ffffff; --text: #333333; }
+body.dark { --main: #ff9fc2; --bg: #1f1b1d; --box: #2f282b; --text: #f2f2f2; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Verdana, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+h1, h2, a { color: var(--main); }
+img { max-width: 100%; border-radius: 8px; }
+main { max-width: 950px; margin: auto; padding: 20px; }
+
+/* menu bar */
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 10px 20px; background: var(--box); border-bottom: 4px solid var(--main); }
+.logo { font-weight: bold; text-decoration: none; }
+nav ul { display: flex; gap: 20px; list-style: none; align-items: center; margin: 0; padding: 0; }
+#menuBtn { display: none; }
+
+button, .btn { font: inherit; padding: 8px 14px; border: 2px solid var(--main); border-radius: 6px; background: var(--box); color: var(--main); cursor: pointer; }
+.btn, .filter.active { background: var(--main); color: var(--bg); text-decoration: none; display: inline-block; }
+
+/* layout with flexbox */
+.welcome { display: flex; gap: 20px; align-items: center; }
+.welcome > * { flex: 1; }
+.boxes { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 20px; }
+.boxes article { flex: 1 1 250px; background: var(--box); border: 1px solid var(--main); border-radius: 8px; padding: 15px; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* form */
+form { display: flex; flex-direction: column; gap: 8px; max-width: 450px; }
+input, textarea { font: inherit; padding: 8px; border: 1px solid #999; border-radius: 5px; }
+
+footer { text-align: center; padding: 15px; font-size: 13px; }
+
+/* for phones */
+@media (max-width: 650px) {
+  #menuBtn { display: block; }
+  nav ul { display: none; flex-direction: column; width: 100%; gap: 10px; padding-top: 10px; }
+  nav ul.open { display: flex; }
+  .welcome { flex-direction: column; }
+}

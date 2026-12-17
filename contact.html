@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Divine Glory Mothercare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- top menu -->
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Divine Glory Mothercare</a>
+      <button type="button" id="menuBtn" aria-expanded="false">☰ Menu</button>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="items.html">Our Items</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><button type="button" id="themeBtn">Dark mode</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact Us</h1>
+    <p>Visit us at Kejetia Dubua Market, Kumasi. Phone: 0XX XXX XXXX</p>
+
+    <form id="contactForm" novalidate>
+      <label for="name">Your name</label>
+      <input type="text" id="name">
+
+      <label for="phone">Phone number</label>
+      <input type="tel" id="phone" placeholder="0241234567">
+
+      <label for="message">What do you want to ask?</label>
+      <textarea id="message" rows="4"></textarea>
+
+      <button type="submit" class="btn">Send</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </main>
+  <footer>
+    <p>© 2026 Divine Glory Mothercare, Kejetia Dubua Market, Kumasi</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
